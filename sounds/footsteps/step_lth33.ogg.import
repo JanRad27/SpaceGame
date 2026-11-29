@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/step_lth33.ogg-7f04347a28c31b01bded5c2d7d44bebf.oggstr"
+
+[deps]
+
+source_file="res://sounds/footsteps/step_lth33.ogg"
+dest_files=[ "res://.import/step_lth33.ogg-7f04347a28c31b01bded5c2d7d44bebf.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0

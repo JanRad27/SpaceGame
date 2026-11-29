@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/step_metal (3).ogg-8544cdfbadff3514d1236e519b1d6fe6.oggstr"
+
+[deps]
+
+source_file="res://sounds/footsteps/step_metal (3).ogg"
+dest_files=[ "res://.import/step_metal (3).ogg-8544cdfbadff3514d1236e519b1d6fe6.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0

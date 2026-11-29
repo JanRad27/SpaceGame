@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/step_cloth3.ogg-6ccccf5ac633f5fab5e0b6df2df716ed.oggstr"
+
+[deps]
+
+source_file="res://sounds/footsteps/step_cloth3.ogg"
+dest_files=[ "res://.import/step_cloth3.ogg-6ccccf5ac633f5fab5e0b6df2df716ed.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0
