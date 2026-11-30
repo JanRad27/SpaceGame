@@ -1,0 +1,6 @@
+key,ru,en
+PLAY_BUTTON,Играть,Play
+SETTINGS_TEXT,Настройки,Settings
+EXIT_BUTTON,Выход,Exit
+MONEY_TEXT,Деньги: %d$,Money: %d$
+ROCKETFUEL_TEXT,Ракетное топливо: %d л.,Rocket Fuel: %d l.
