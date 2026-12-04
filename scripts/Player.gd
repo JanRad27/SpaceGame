@@ -1,43 +1,39 @@
-extends Spatial
+extends KinematicBody
 
-var velocity: Vector3 = Vector3.ZERO
-var speed = 5.0
+export(int) var speed = 50.0
 var player: AudioStreamPlayer = AudioStreamPlayer.new()
 
-# Declare member variables here. Examples:
-# var a = 2
-# var b = "text"
-
-
-# Called when the node enters the scene tree for the first time.
 func _ready():
 	add_child(player)
+	Global.player_rotateable = true
+	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 
 func _physics_process(delta):
+	var direction = Vector3.ZERO
+	
+	# Собираем направление с учетом поворота игрока (transform.basis)
 	if Input.is_action_pressed("Move_Forward"):
-		translate(Vector3.FORWARD * speed * delta)
-		if not player.playing:
-			player.stream = load("res://sounds/footsteps/step_cloth1.ogg")
-			player.play()
-	elif Input.is_action_pressed("Move_Back"):
-		translate(Vector3.BACK * speed * delta)
-		if not player.playing:
-			player.stream = load("res://sounds/footsteps/step_cloth1.ogg")
-			player.play()
-	elif Input.is_action_pressed("Move_Left"):
-		translate(Vector3.LEFT * speed * delta)
-		if not player.playing:
-			player.stream = load("res://sounds/footsteps/step_cloth1.ogg")
-			player.play()
-	elif Input.is_action_pressed("Move_Right"):
-		translate(Vector3.RIGHT * speed * delta)
+		direction += transform.basis.z
+	if Input.is_action_pressed("Move_Back"):
+		direction -= transform.basis.z
+	if Input.is_action_pressed("Move_Left"):
+		direction += transform.basis.x
+	if Input.is_action_pressed("Move_Right"):
+		direction -= transform.basis.x
+		
+	direction = direction.normalized()
+	
+	# Двигаем БЕЗ умножения на delta и указываем Vector3.UP
+	move_and_slide(direction * speed, Vector3.UP)
+	
+	# Звук шагов
+	if direction != Vector3.ZERO:
 		if not player.playing:
 			player.stream = load("res://sounds/footsteps/step_cloth1.ogg")
 			player.play()
 	else:
 		player.stop()
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-#func _process(delta):
-#	pass
+func _input(event):
+	if event is InputEventMouseMotion and Global.player_rotateable:
+		rotate_y(-event.relative.x * 0.003)

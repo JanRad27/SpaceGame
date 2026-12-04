@@ -1,0 +1,19 @@
+[gd_scene load_steps=5 format=2]
+
+[ext_resource path="res://scenes/Player.tscn" type="PackedScene" id=1]
+[ext_resource path="res://resources/Earth_Mesh.tres" type="PlaneMesh" id=2]
+[ext_resource path="res://scripts/Earth.gd" type="Script" id=3]
+[ext_resource path="res://scenes/House.tscn" type="PackedScene" id=5]
+
+[node name="Earth" type="Spatial"]
+transform = Transform( 0.956415, 0, 0, 0, 0.956415, 0, 0, 0, 0.956415, 0, -0.0212026, 0 )
+script = ExtResource( 3 )
+
+[node name="MeshInstance" type="MeshInstance" parent="."]
+mesh = ExtResource( 2 )
+
+[node name="дом" parent="." instance=ExtResource( 5 )]
+transform = Transform( 26.0196, 0, 0, 0, 33.1629, 0, 0, 0, 30.5461, 0, 0, 197.352 )
+
+[node name="Player" parent="." instance=ExtResource( 1 )]
+transform = Transform( -5.3397, 0, 13.3758, 0, 17.8439, 0, -19.928, 0, -3.58402, -181.929, 5.22785, 284.164 )

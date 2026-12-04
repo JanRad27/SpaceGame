@@ -4,3 +4,8 @@ SETTINGS_TEXT,Настройки,Settings
 EXIT_BUTTON,Выход,Exit
 MONEY_TEXT,Деньги: %d$,Money: %d$
 ROCKETFUEL_TEXT,Ракетное топливо: %d л.,Rocket Fuel: %d l.
+MENU_BUTTON,В меню,Go menu
+PAUSE_TEXT,Пауза,Pause
+RETURNGAME_BUTTON,Вернутся к игре,Return to game
+LOADING_TEXT,Загрузка…,Loading…
+GETTINGREADY_TEXT,Мы подготавливаем сцену для вас…,We getting ready scene to you…

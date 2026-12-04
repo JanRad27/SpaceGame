@@ -2,15 +2,15 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/рука.png-691bd1103e48a837be5d687383ab571b.stex"
+path="res://.import/рука.png-59d94e921009e85f8ad37090bc5a341e.stex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://models/рука.png"
-dest_files=[ "res://.import/рука.png-691bd1103e48a837be5d687383ab571b.stex" ]
+source_file="res://models/Player/рука.png"
+dest_files=[ "res://.import/рука.png-59d94e921009e85f8ad37090bc5a341e.stex" ]
 
 [params]
 

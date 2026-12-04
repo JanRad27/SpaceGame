@@ -13,6 +13,9 @@ func _ready():
 func quit():
 	get_tree().quit()
 
+func go_earth():
+	Loading.start_load("res://scenes/Earth.tscn")
+
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 #func _process(delta):

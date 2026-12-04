@@ -36,7 +36,7 @@ size_flags_vertical = 3
 custom_colors/font_color = Color( 1, 1, 1, 1 )
 custom_fonts/font = ExtResource( 3 )
 custom_styles/normal = ExtResource( 2 )
-text = "Play"
+text = "PLAY_BUTTON"
 
 [node name="Settings" type="Button" parent="VBoxContainer"]
 margin_top = 41.0
@@ -47,7 +47,7 @@ size_flags_vertical = 3
 custom_colors/font_color = Color( 1, 1, 1, 1 )
 custom_fonts/font = ExtResource( 3 )
 custom_styles/normal = ExtResource( 2 )
-text = "Settings"
+text = "SETTINGS_TEXT"
 
 [node name="Exit" type="Button" parent="VBoxContainer"]
 margin_top = 82.0
@@ -58,6 +58,7 @@ size_flags_vertical = 3
 custom_colors/font_color = Color( 1, 1, 1, 1 )
 custom_fonts/font = ExtResource( 3 )
 custom_styles/normal = ExtResource( 2 )
-text = "Exit"
+text = "EXIT_BUTTON"
 
+[connection signal="pressed" from="VBoxContainer/Play" to="." method="go_earth"]
 [connection signal="pressed" from="VBoxContainer/Exit" to="." method="quit"]

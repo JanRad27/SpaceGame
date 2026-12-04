@@ -2,15 +2,15 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/кожа.png-b6330a7641a93e49f7432635952da93e.stex"
+path="res://.import/кожа.png-290c501b7a9252c72e2ce16515dbf127.stex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://models/кожа.png"
-dest_files=[ "res://.import/кожа.png-b6330a7641a93e49f7432635952da93e.stex" ]
+source_file="res://models/Player/кожа.png"
+dest_files=[ "res://.import/кожа.png-290c501b7a9252c72e2ce16515dbf127.stex" ]
 
 [params]
 

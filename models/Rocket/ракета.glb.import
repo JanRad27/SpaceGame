@@ -2,12 +2,12 @@
 
 importer="scene"
 type="PackedScene"
-path="res://.import/Player.glb-78838af86bccc68eb0935dda6e95df24.scn"
+path="res://.import/ракета.glb-29f552bc4e5d8673c21d8d0eac24f520.scn"
 
 [deps]
 
-source_file="res://models/Player.glb"
-dest_files=[ "res://.import/Player.glb-78838af86bccc68eb0935dda6e95df24.scn" ]
+source_file="res://models/Rocket/ракета.glb"
+dest_files=[ "res://.import/ракета.glb-29f552bc4e5d8673c21d8d0eac24f520.scn" ]
 
 [params]
 
